@@ -24,4 +24,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Bhavana-lakkakula/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
+## String
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Bhavana-lakkakula/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Bhavana-lakkakula/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Simulation
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Bhavana-lakkakula/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
