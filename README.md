@@ -46,4 +46,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Bhavana-lakkakula/leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Bhavana-lakkakula/leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
